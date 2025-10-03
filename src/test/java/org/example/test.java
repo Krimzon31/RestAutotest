@@ -86,7 +86,7 @@ public class test extends TestConfig{
                 .accept("application/json")
                 .body("{\"name\": \""+ name +"\", \"type\": \""+ type +"\", \"exotic\": "+ exotic +"}")
                 .when()
-                .post("/api/food"); // должно работать
+                .post("/api/food");
     }
 
     void checkSuccessfullRequest(Response response){
