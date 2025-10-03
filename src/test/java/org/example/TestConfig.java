@@ -10,7 +10,7 @@ import java.sql.*;
 
 public class TestConfig {
 
-    protected static WebDriver driver; // поле класса
+    protected static WebDriver driver;
     private static String baseAddress = "http://localhost:8080/food";
     protected static Connection connection;
     protected static Statement statement;
@@ -22,7 +22,7 @@ public class TestConfig {
             System.setProperty("webdriver.chrome.driver",
                     "\\src\\test\\resources\\chromedriver.exe");
 
-            driver = new ChromeDriver(); // присваиваем полю класса
+            driver = new ChromeDriver();
             driver.get(baseAddress);
 
 
